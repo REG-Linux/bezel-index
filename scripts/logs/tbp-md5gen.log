@@ -6820,3 +6820,761 @@
 2026-11-01 10:46:26 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
 2026-11-01 10:46:27 227 bezels for system wswanc were generated
 2026-11-01 10:46:27 * Cleanup and exiting
+2026-12-01 20:43:56 Starting script v20210130
+2026-12-01 20:43:56 * Generate
+2026-12-01 20:43:56 Path to systems list /home/runner/work/bezel-index/bezel-index/scripts/tbp_systems.txt
+2026-12-01 20:43:56 Current system #1 3do
+2026-12-01 20:43:56 URL : https://github.com/thebezelproject/bezelproject-3DO
+2026-12-01 20:43:56 Git repository : bezelproject-3DO
+2026-12-01 20:43:56 Git bezels path : /retroarch/overlay/GameBezels/3DO
+2026-12-01 20:43:56 Git default bezel file : Panasonic-3DO.png
+2026-12-01 20:43:56 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:43:56 Installing system for 3do
+2026-12-01 20:43:56 File zip : https://github.com/thebezelproject/bezelproject-3DO/archive/master.zip
+2026-12-01 20:43:56 Downloading file. Please wait...
+2026-12-01 20:44:03 Unzipping file...
+2026-12-01 20:44:04 Generating md5 and index files...
+2026-12-01 20:44:04 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:44:09 740 bezels for system 3do were generated
+2026-12-01 20:44:09 Current system #2 3ds
+2026-12-01 20:44:09 URL : https://github.com/thebezelproject/bezelproject-N3DS
+2026-12-01 20:44:09 Git repository : bezelproject-N3DS
+2026-12-01 20:44:09 Git bezels path : /retroarch/overlay/GameBezels/N3DS
+2026-12-01 20:44:09 Git default bezel file : Nintendo-3DS.png
+2026-12-01 20:44:09 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:44:09 Installing system for 3ds
+2026-12-01 20:44:09 File zip : https://github.com/thebezelproject/bezelproject-N3DS/archive/master.zip
+2026-12-01 20:44:09 Downloading file. Please wait...
+2026-12-01 20:46:21 Unzipping file...
+2026-12-01 20:46:39 Generating md5 and index files...
+2026-12-01 20:46:39 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:47:25 7067 bezels for system 3ds were generated
+2026-12-01 20:47:30 Current system #3 amigacd32
+2026-12-01 20:47:30 URL : https://github.com/thebezelproject/bezelproject-CD32
+2026-12-01 20:47:30 Git repository : bezelproject-CD32
+2026-12-01 20:47:30 Git bezels path : /retroarch/overlay/GameBezels/Amiga
+2026-12-01 20:47:30 Git default bezel file : Commodore-Amiga-CD32.png
+2026-12-01 20:47:30 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:47:30 Installing system for amigacd32
+2026-12-01 20:47:30 File zip : https://github.com/thebezelproject/bezelproject-CD32/archive/master.zip
+2026-12-01 20:47:30 Downloading file. Please wait...
+2026-12-01 20:47:32 Unzipping file...
+2026-12-01 20:47:32 Generating md5 and index files...
+2026-12-01 20:47:32 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:47:32 0 bezels for system amigacd32 were generated
+2026-12-01 20:47:32 Current system #4 amigacdtv
+2026-12-01 20:47:32 URL : https://github.com/thebezelproject/bezelproject-CDTV
+2026-12-01 20:47:32 Git repository : bezelproject-CDTV
+2026-12-01 20:47:33 Git bezels path : /retroarch/overlay/GameBezels/Amiga
+2026-12-01 20:47:33 Git default bezel file : Commodore-CDTV.png
+2026-12-01 20:47:33 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:47:33 Installing system for amigacdtv
+2026-12-01 20:47:33 File zip : https://github.com/thebezelproject/bezelproject-CDTV/archive/master.zip
+2026-12-01 20:47:33 Downloading file. Please wait...
+2026-12-01 20:47:34 Unzipping file...
+2026-12-01 20:47:34 Generating md5 and index files...
+2026-12-01 20:47:34 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:47:34 0 bezels for system amigacdtv were generated
+2026-12-01 20:47:34 Current system #5 atari2600
+2026-12-01 20:47:34 URL : https://github.com/thebezelproject/bezelproject-Atari2600
+2026-12-01 20:47:34 Git repository : bezelproject-Atari2600
+2026-12-01 20:47:34 Git bezels path : /retroarch/overlay/GameBezels/Atari2600
+2026-12-01 20:47:34 Git default bezel file : Atari-2600.cfg
+2026-12-01 20:47:34 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:47:34 Installing system for atari2600
+2026-12-01 20:47:34 File zip : https://github.com/thebezelproject/bezelproject-Atari2600/archive/master.zip
+2026-12-01 20:47:34 Downloading file. Please wait...
+2026-12-01 20:47:40 Unzipping file...
+2026-12-01 20:47:42 Generating md5 and index files...
+2026-12-01 20:47:42 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:47:48 879 bezels for system atari2600 were generated
+2026-12-01 20:47:48 Current system #6 atari5200
+2026-12-01 20:47:48 URL : https://github.com/thebezelproject/bezelproject-Atari5200
+2026-12-01 20:47:48 Git repository : bezelproject-Atari5200
+2026-12-01 20:47:48 Git bezels path : /retroarch/overlay/GameBezels/Atari5200
+2026-12-01 20:47:48 Git default bezel file : Atari-5200.png
+2026-12-01 20:47:48 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:47:48 Installing system for atari5200
+2026-12-01 20:47:48 File zip : https://github.com/thebezelproject/bezelproject-Atari5200/archive/master.zip
+2026-12-01 20:47:48 Downloading file. Please wait...
+2026-12-01 20:47:50 Unzipping file...
+2026-12-01 20:47:50 Generating md5 and index files...
+2026-12-01 20:47:50 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:47:52 178 bezels for system atari5200 were generated
+2026-12-01 20:47:52 Current system #7 atari7800
+2026-12-01 20:47:52 URL : https://github.com/thebezelproject/bezelproject-Atari7800
+2026-12-01 20:47:52 Git repository : bezelproject-Atari7800
+2026-12-01 20:47:52 Git bezels path : /retroarch/overlay/GameBezels/Atari7800
+2026-12-01 20:47:52 Git default bezel file : Atari-7800.png
+2026-12-01 20:47:52 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:47:52 Installing system for atari7800
+2026-12-01 20:47:52 File zip : https://github.com/thebezelproject/bezelproject-Atari7800/archive/master.zip
+2026-12-01 20:47:52 Downloading file. Please wait...
+2026-12-01 20:47:57 Unzipping file...
+2026-12-01 20:47:57 Generating md5 and index files...
+2026-12-01 20:47:57 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:47:59 232 bezels for system atari7800 were generated
+2026-12-01 20:47:59 Current system #8 atomiswave
+2026-12-01 20:47:59 URL : https://github.com/thebezelproject/bezelproject-Atomiswave
+2026-12-01 20:47:59 Git repository : bezelproject-Atomiswave
+2026-12-01 20:47:59 Git bezels path : /retroarch/overlay/GameBezels/Atomiswave
+2026-12-01 20:47:59 Git default bezel file : Atomiswave.png
+2026-12-01 20:47:59 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:47:59 Installing system for atomiswave
+2026-12-01 20:47:59 File zip : https://github.com/thebezelproject/bezelproject-Atomiswave/archive/master.zip
+2026-12-01 20:47:59 Downloading file. Please wait...
+2026-12-01 20:48:00 Unzipping file...
+2026-12-01 20:48:00 Generating md5 and index files...
+2026-12-01 20:48:00 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:48:00 26 bezels for system atomiswave were generated
+2026-12-01 20:48:00 Current system #9 c64
+2026-12-01 20:48:00 URL : https://github.com/thebezelproject/bezelproject-C64
+2026-12-01 20:48:00 Git repository : bezelproject-C64
+2026-12-01 20:48:00 Git bezels path : /retroarch/overlay/GameBezels/C64
+2026-12-01 20:48:00 Git default bezel file : Commodore-64.png Commodore-64.png
+2026-12-01 20:48:00 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:48:00 Installing system for c64
+2026-12-01 20:48:00 File zip : https://github.com/thebezelproject/bezelproject-C64/archive/master.zip
+2026-12-01 20:48:00 Downloading file. Please wait...
+2026-12-01 20:48:03 Unzipping file...
+2026-12-01 20:48:04 Generating md5 and index files...
+2026-12-01 20:48:04 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:48:08 465 bezels for system c64 were generated
+2026-12-01 20:48:08 Current system #10 channelf
+2026-12-01 20:48:08 URL : https://github.com/thebezelproject/bezelproject-ChannelF
+2026-12-01 20:48:08 Git repository : bezelproject-ChannelF
+2026-12-01 20:48:08 Git bezels path : /retroarch/overlay/GameBezels/ChannelF
+2026-12-01 20:48:08 Git default bezel file : Fairchild-Channel-F.png
+2026-12-01 20:48:08 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:48:08 Installing system for channelf
+2026-12-01 20:48:08 File zip : https://github.com/thebezelproject/bezelproject-ChannelF/archive/master.zip
+2026-12-01 20:48:08 Downloading file. Please wait...
+2026-12-01 20:48:08 Unzipping file...
+2026-12-01 20:48:08 Generating md5 and index files...
+2026-12-01 20:48:08 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:48:09 30 bezels for system channelf were generated
+2026-12-01 20:48:09 Current system #11 colecovision
+2026-12-01 20:48:09 URL : https://github.com/thebezelproject/bezelproject-ColecoVision
+2026-12-01 20:48:09 Git repository : bezelproject-ColecoVision
+2026-12-01 20:48:09 Git bezels path : /retroarch/overlay/GameBezels/ColecoVision
+2026-12-01 20:48:09 Git default bezel file : Colecovision.png
+2026-12-01 20:48:09 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:48:09 Installing system for colecovision
+2026-12-01 20:48:09 File zip : https://github.com/thebezelproject/bezelproject-ColecoVision/archive/master.zip
+2026-12-01 20:48:09 Downloading file. Please wait...
+2026-12-01 20:48:10 Unzipping file...
+2026-12-01 20:48:11 Generating md5 and index files...
+2026-12-01 20:48:11 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:48:12 200 bezels for system colecovision were generated
+2026-12-01 20:48:12 Current system #12 daphne
+2026-12-01 20:48:12 URL : https://github.com/thebezelproject/bezelproject-Daphne
+2026-12-01 20:48:12 Git repository : bezelproject-Daphne
+2026-12-01 20:48:12 Git bezels path : /retroarch/overlay/GameBezels/Daphne
+2026-12-01 20:48:12 Git default bezel file : Daphne.png
+2026-12-01 20:48:12 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:48:12 Installing system for daphne
+2026-12-01 20:48:12 File zip : https://github.com/thebezelproject/bezelproject-Daphne/archive/master.zip
+2026-12-01 20:48:12 Downloading file. Please wait...
+2026-12-01 20:48:13 Unzipping file...
+2026-12-01 20:48:13 Generating md5 and index files...
+2026-12-01 20:48:13 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:48:13 20 bezels for system daphne were generated
+2026-12-01 20:48:13 Current system #13 dreamcast
+2026-12-01 20:48:13 URL : https://github.com/thebezelproject/bezelproject-Dreamcast
+2026-12-01 20:48:13 Git repository : bezelproject-Dreamcast
+2026-12-01 20:48:13 Git bezels path : /retroarch/overlay/GameBezels/Dreamcast
+2026-12-01 20:48:13 Git default bezel file : Dreamcast.png
+2026-12-01 20:48:13 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:48:13 Installing system for dreamcast
+2026-12-01 20:48:13 File zip : https://github.com/thebezelproject/bezelproject-Dreamcast/archive/master.zip
+2026-12-01 20:48:13 Downloading file. Please wait...
+2026-12-01 20:48:23 Unzipping file...
+2026-12-01 20:48:25 Generating md5 and index files...
+2026-12-01 20:48:25 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:48:33 1178 bezels for system dreamcast were generated
+2026-12-01 20:48:34 Current system #14 fbneo
+2026-12-01 20:48:34 URL : https://github.com/thebezelproject/bezelproject-MAME
+2026-12-01 20:48:34 Git repository : bezelproject-MAME
+2026-12-01 20:48:34 Git bezels path : /retroarch/overlay/ArcadeBezels
+2026-12-01 20:48:34 Git default bezel file : MAME-Horizontal.png
+2026-12-01 20:48:34 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:48:34 Installing system for fbneo
+2026-12-01 20:48:34 File zip : https://github.com/thebezelproject/bezelproject-MAME/archive/master.zip
+2026-12-01 20:48:34 Downloading file. Please wait...
+2026-12-01 20:49:58 Unzipping file...
+2026-12-01 20:50:18 Generating md5 and index files...
+2026-12-01 20:50:18 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:51:28 11205 bezels for system fbneo were generated
+2026-12-01 20:51:41 Current system #15 fds
+2026-12-01 20:51:41 URL : https://github.com/thebezelproject/bezelproject-FDS
+2026-12-01 20:51:41 Git repository : bezelproject-FDS
+2026-12-01 20:51:41 Git bezels path : /retroarch/overlay/GameBezels/FDS
+2026-12-01 20:51:41 Git default bezel file : Nintendo-Famicom-Disk-System.png
+2026-12-01 20:51:41 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:51:41 Installing system for fds
+2026-12-01 20:51:41 File zip : https://github.com/thebezelproject/bezelproject-FDS/archive/master.zip
+2026-12-01 20:51:41 Downloading file. Please wait...
+2026-12-01 20:51:45 Unzipping file...
+2026-12-01 20:51:46 Generating md5 and index files...
+2026-12-01 20:51:46 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:51:48 396 bezels for system fds were generated
+2026-12-01 20:51:48 Current system #16 gamecube
+2026-12-01 20:51:48 URL : https://github.com/thebezelproject/bezelproject-GC
+2026-12-01 20:51:48 Git repository : bezelproject-GC
+2026-12-01 20:51:48 Git bezels path : /retroarch/overlay/GameBezels/GC
+2026-12-01 20:51:48 Git default bezel file : Nintendo-GameCube.png
+2026-12-01 20:51:48 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:51:48 Installing system for gamecube
+2026-12-01 20:51:48 File zip : https://github.com/thebezelproject/bezelproject-GC/archive/master.zip
+2026-12-01 20:51:48 Downloading file. Please wait...
+2026-12-01 20:52:02 Unzipping file...
+2026-12-01 20:52:05 Generating md5 and index files...
+2026-12-01 20:52:05 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:52:15 1717 bezels for system gamecube were generated
+2026-12-01 20:52:17 Current system #17 gamegear
+2026-12-01 20:52:17 URL : https://github.com/thebezelproject/bezelproject-GameGear
+2026-12-01 20:52:17 Git repository : bezelproject-GameGear
+2026-12-01 20:52:17 Git bezels path : /retroarch/overlay/GameBezels/GameGear
+2026-12-01 20:52:17 Git default bezel file : Sega-Game-Gear.png
+2026-12-01 20:52:17 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:52:17 Installing system for gamegear
+2026-12-01 20:52:17 File zip : https://github.com/thebezelproject/bezelproject-GameGear/archive/master.zip
+2026-12-01 20:52:17 Downloading file. Please wait...
+2026-12-01 20:52:23 Unzipping file...
+2026-12-01 20:52:24 Generating md5 and index files...
+2026-12-01 20:52:24 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:52:29 850 bezels for system gamegear were generated
+2026-12-01 20:52:30 Current system #18 gb
+2026-12-01 20:52:30 URL : https://github.com/thebezelproject/bezelproject-GB
+2026-12-01 20:52:30 Git repository : bezelproject-GB
+2026-12-01 20:52:30 Git bezels path : /retroarch/overlay/GameBezels/GB
+2026-12-01 20:52:30 Git default bezel file : Nintendo-Game-Boy.png
+2026-12-01 20:52:30 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:52:30 Installing system for gb
+2026-12-01 20:52:30 File zip : https://github.com/thebezelproject/bezelproject-GB/archive/master.zip
+2026-12-01 20:52:30 Downloading file. Please wait...
+2026-12-01 20:52:53 Unzipping file...
+2026-12-01 20:52:57 Generating md5 and index files...
+2026-12-01 20:52:57 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:53:11 2205 bezels for system gb were generated
+2026-12-01 20:53:11 Current system #19 gba
+2026-12-01 20:53:11 URL : https://github.com/thebezelproject/bezelproject-GBA
+2026-12-01 20:53:11 Git repository : bezelproject-GBA
+2026-12-01 20:53:11 Git bezels path : /retroarch/overlay/GameBezels/GBA
+2026-12-01 20:53:11 Git default bezel file : Nintendo-Game-Boy-Advance.png
+2026-12-01 20:53:11 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:53:11 Installing system for gba
+2026-12-01 20:53:11 File zip : https://github.com/thebezelproject/bezelproject-GBA/archive/master.zip
+2026-12-01 20:53:11 Downloading file. Please wait...
+2026-12-01 20:53:32 Unzipping file...
+2026-12-01 20:53:36 Generating md5 and index files...
+2026-12-01 20:53:36 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:53:58 3591 bezels for system gba were generated
+2026-12-01 20:53:59 Current system #20 gbc
+2026-12-01 20:53:59 URL : https://github.com/thebezelproject/bezelproject-GBC
+2026-12-01 20:53:59 Git repository : bezelproject-GBC
+2026-12-01 20:53:59 Git bezels path : /retroarch/overlay/GameBezels/GBC
+2026-12-01 20:53:59 Git default bezel file : Nintendo-Game-Boy-Color.png
+2026-12-01 20:53:59 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:53:59 Installing system for gbc
+2026-12-01 20:53:59 File zip : https://github.com/thebezelproject/bezelproject-GBC/archive/master.zip
+2026-12-01 20:53:59 Downloading file. Please wait...
+2026-12-01 20:54:26 Unzipping file...
+2026-12-01 20:54:30 Generating md5 and index files...
+2026-12-01 20:54:30 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:54:45 2461 bezels for system gbc were generated
+2026-12-01 20:54:46 Current system #21 gx4000
+2026-12-01 20:54:46 URL : https://github.com/thebezelproject/bezelproject-AmstradGX4000
+2026-12-01 20:54:46 Git repository : bezelproject-AmstradGX4000
+2026-12-01 20:54:46 Git bezels path : /retroarch/overlay/GameBezels/AmstradGX4000
+2026-12-01 20:54:46 Git default bezel file : Amstrad-GX4000.png
+2026-12-01 20:54:46 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:54:46 Installing system for gx4000
+2026-12-01 20:54:46 File zip : https://github.com/thebezelproject/bezelproject-AmstradGX4000/archive/master.zip
+2026-12-01 20:54:46 Downloading file. Please wait...
+2026-12-01 20:54:46 Unzipping file...
+2026-12-01 20:54:46 Generating md5 and index files...
+2026-12-01 20:54:46 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:54:46 25 bezels for system gx4000 were generated
+2026-12-01 20:54:46 Current system #22 intellivision
+2026-12-01 20:54:46 URL : https://github.com/thebezelproject/bezelproject-Intellivision
+2026-12-01 20:54:46 Git repository : bezelproject-Intellivision
+2026-12-01 20:54:46 Git bezels path : /retroarch/overlay/GameBezels/Intellivision
+2026-12-01 20:54:46 Git default bezel file : Mattel-Intellivision.png
+2026-12-01 20:54:46 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:54:46 Installing system for intellivision
+2026-12-01 20:54:46 File zip : https://github.com/thebezelproject/bezelproject-Intellivision/archive/master.zip
+2026-12-01 20:54:46 Downloading file. Please wait...
+2026-12-01 20:54:49 Unzipping file...
+2026-12-01 20:54:49 Generating md5 and index files...
+2026-12-01 20:54:49 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:54:50 203 bezels for system intellivision were generated
+2026-12-01 20:54:50 Current system #23 jaguar
+2026-12-01 20:54:50 URL : https://github.com/thebezelproject/bezelproject-AtariJaguar
+2026-12-01 20:54:50 Git repository : bezelproject-AtariJaguar
+2026-12-01 20:54:50 Git bezels path : /retroarch/overlay/GameBezels/AtariJaguar
+2026-12-01 20:54:50 Git default bezel file : Atari-Jaguar.png
+2026-12-01 20:54:50 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:54:50 Installing system for jaguar
+2026-12-01 20:54:50 File zip : https://github.com/thebezelproject/bezelproject-AtariJaguar/archive/master.zip
+2026-12-01 20:54:50 Downloading file. Please wait...
+2026-12-01 20:54:54 Unzipping file...
+2026-12-01 20:54:55 Generating md5 and index files...
+2026-12-01 20:54:55 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:54:57 274 bezels for system jaguar were generated
+2026-12-01 20:54:57 Current system #24 lynx
+2026-12-01 20:54:57 URL : https://github.com/thebezelproject/bezelproject-AtariLynx
+2026-12-01 20:54:57 Git repository : bezelproject-AtariLynx
+2026-12-01 20:54:57 Git bezels path : /retroarch/overlay/GameBezels/AtariLynx
+2026-12-01 20:54:57 Git default bezel file : Atari-Lynx-Horizontal.png
+2026-12-01 20:54:57 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:54:57 Installing system for lynx
+2026-12-01 20:54:57 File zip : https://github.com/thebezelproject/bezelproject-AtariLynx/archive/master.zip
+2026-12-01 20:54:57 Downloading file. Please wait...
+2026-12-01 20:54:59 Unzipping file...
+2026-12-01 20:55:00 Generating md5 and index files...
+2026-12-01 20:55:00 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:55:02 397 bezels for system lynx were generated
+2026-12-01 20:55:02 Current system #25 mame
+2026-12-01 20:55:02 URL : https://github.com/thebezelproject/bezelproject-MAME
+2026-12-01 20:55:02 Git repository : bezelproject-MAME
+2026-12-01 20:55:02 Git bezels path : /retroarch/overlay/ArcadeBezels
+2026-12-01 20:55:02 Git default bezel file : MAME-Horizontal.png
+2026-12-01 20:55:02 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:55:02 Installing system for mame
+2026-12-01 20:55:02 File zip : https://github.com/thebezelproject/bezelproject-MAME/archive/master.zip
+2026-12-01 20:55:02 Downloading file. Please wait...
+2026-12-01 20:56:29 Unzipping file...
+2026-12-01 20:56:48 Generating md5 and index files...
+2026-12-01 20:56:48 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:57:56 11205 bezels for system mame were generated
+2026-12-01 20:58:10 Current system #26 mastersystem
+2026-12-01 20:58:10 URL : https://github.com/thebezelproject/bezelproject-MasterSystem
+2026-12-01 20:58:10 Git repository : bezelproject-MasterSystem
+2026-12-01 20:58:10 Git bezels path : /retroarch/overlay/GameBezels/MasterSystem
+2026-12-01 20:58:10 Git default bezel file : Sega-Master-System.png
+2026-12-01 20:58:10 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:58:10 Installing system for mastersystem
+2026-12-01 20:58:10 File zip : https://github.com/thebezelproject/bezelproject-MasterSystem/archive/master.zip
+2026-12-01 20:58:10 Downloading file. Please wait...
+2026-12-01 20:58:24 Unzipping file...
+2026-12-01 20:58:26 Generating md5 and index files...
+2026-12-01 20:58:26 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:58:33 1065 bezels for system mastersystem were generated
+2026-12-01 20:58:33 Current system #27 megadrive
+2026-12-01 20:58:33 URL : https://github.com/thebezelproject/bezelproject-MegaDrive
+2026-12-01 20:58:33 Git repository : bezelproject-MegaDrive
+2026-12-01 20:58:33 Git bezels path : /retroarch/overlay/GameBezels/Megadrive
+2026-12-01 20:58:33 Git default bezel file : Sega-Mega-Drive.png
+2026-12-01 20:58:33 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:58:33 Installing system for megadrive
+2026-12-01 20:58:33 File zip : https://github.com/thebezelproject/bezelproject-MegaDrive/archive/master.zip
+2026-12-01 20:58:33 Downloading file. Please wait...
+2026-12-01 20:58:56 Unzipping file...
+2026-12-01 20:59:01 Generating md5 and index files...
+2026-12-01 20:59:01 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:59:01 0 bezels for system megadrive were generated
+2026-12-01 20:59:01 Current system #28 msx
+2026-12-01 20:59:01 URL : https://github.com/thebezelproject/bezelproject-MSX
+2026-12-01 20:59:01 Git repository : bezelproject-MSX
+2026-12-01 20:59:01 Git bezels path : /retroarch/overlay/GameBezels/MSX
+2026-12-01 20:59:01 Git default bezel file : Microsoft-MSX.png
+2026-12-01 20:59:01 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:59:01 Installing system for msx
+2026-12-01 20:59:01 File zip : https://github.com/thebezelproject/bezelproject-MSX/archive/master.zip
+2026-12-01 20:59:01 Downloading file. Please wait...
+2026-12-01 20:59:09 Unzipping file...
+2026-12-01 20:59:10 Generating md5 and index files...
+2026-12-01 20:59:10 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:59:16 916 bezels for system msx were generated
+2026-12-01 20:59:16 Current system #29 msx2
+2026-12-01 20:59:16 URL : https://github.com/thebezelproject/bezelproject-MSX2
+2026-12-01 20:59:16 Git repository : bezelproject-MSX2
+2026-12-01 20:59:16 Git bezels path : /retroarch/overlay/GameBezels/MSX2
+2026-12-01 20:59:16 Git default bezel file : Microsoft-MSX2.png
+2026-12-01 20:59:16 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:59:16 Installing system for msx2
+2026-12-01 20:59:16 File zip : https://github.com/thebezelproject/bezelproject-MSX2/archive/master.zip
+2026-12-01 20:59:16 Downloading file. Please wait...
+2026-12-01 20:59:18 Unzipping file...
+2026-12-01 20:59:18 Generating md5 and index files...
+2026-12-01 20:59:18 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:59:20 197 bezels for system msx2 were generated
+2026-12-01 20:59:20 Current system #30 msx2+
+2026-12-01 20:59:20 URL : https://github.com/thebezelproject/bezelproject-MSX2Plus
+2026-12-01 20:59:20 Git repository : bezelproject-MSX2Plus
+2026-12-01 20:59:20 Git bezels path : /retroarch/overlay/GameBezels/MSX2Plus
+2026-12-01 20:59:20 Git default bezel file : Microsoft-MSX2Plus.png
+2026-12-01 20:59:20 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:59:20 Installing system for msx2+
+2026-12-01 20:59:20 File zip : https://github.com/thebezelproject/bezelproject-MSX2Plus/archive/master.zip
+2026-12-01 20:59:20 Downloading file. Please wait...
+2026-12-01 20:59:21 Unzipping file...
+2026-12-01 20:59:21 Generating md5 and index files...
+2026-12-01 20:59:21 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:59:22 87 bezels for system msx2+ were generated
+2026-12-01 20:59:22 Current system #31 msxturbor
+2026-12-01 20:59:22 URL : https://github.com/thebezelproject/bezelproject-MSXTurbo
+2026-12-01 20:59:22 Git repository : bezelproject-MSXTurbo
+2026-12-01 20:59:22 Git bezels path : /retroarch/overlay/GameBezels/MSXTurbo
+2026-12-01 20:59:22 Git default bezel file : Microsoft-MSXTurbo.png
+2026-12-01 20:59:22 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:59:22 Installing system for msxturbor
+2026-12-01 20:59:22 File zip : https://github.com/thebezelproject/bezelproject-MSXTurbo/archive/master.zip
+2026-12-01 20:59:22 Downloading file. Please wait...
+2026-12-01 20:59:22 Unzipping file...
+2026-12-01 20:59:22 Generating md5 and index files...
+2026-12-01 20:59:22 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:59:23 44 bezels for system msxturbor were generated
+2026-12-01 20:59:23 Current system #32 n64
+2026-12-01 20:59:23 URL : https://github.com/thebezelproject/bezelproject-N64
+2026-12-01 20:59:23 Git repository : bezelproject-N64
+2026-12-01 20:59:23 Git bezels path : /retroarch/overlay/GameBezels/N64
+2026-12-01 20:59:23 Git default bezel file : Nintendo-64.png
+2026-12-01 20:59:23 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:59:23 Installing system for n64
+2026-12-01 20:59:23 File zip : https://github.com/thebezelproject/bezelproject-N64/archive/master.zip
+2026-12-01 20:59:23 Downloading file. Please wait...
+2026-12-01 20:59:33 Unzipping file...
+2026-12-01 20:59:35 Generating md5 and index files...
+2026-12-01 20:59:35 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:59:42 1215 bezels for system n64 were generated
+2026-12-01 20:59:43 Current system #33 naomi
+2026-12-01 20:59:43 URL : https://github.com/thebezelproject/bezelproject-Naomi
+2026-12-01 20:59:43 Git repository : bezelproject-Naomi
+2026-12-01 20:59:43 Git bezels path : /retroarch/overlay/GameBezels/Naomi
+2026-12-01 20:59:43 Git default bezel file : Naomi.png
+2026-12-01 20:59:43 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:59:43 Installing system for naomi
+2026-12-01 20:59:43 File zip : https://github.com/thebezelproject/bezelproject-Naomi/archive/master.zip
+2026-12-01 20:59:43 Downloading file. Please wait...
+2026-12-01 20:59:49 Unzipping file...
+2026-12-01 20:59:50 Generating md5 and index files...
+2026-12-01 20:59:50 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 20:59:51 189 bezels for system naomi were generated
+2026-12-01 20:59:51 Current system #34 nds
+2026-12-01 20:59:51 URL : https://github.com/thebezelproject/bezelproject-NDS
+2026-12-01 20:59:51 Git repository : bezelproject-NDS
+2026-12-01 20:59:51 Git bezels path : /retroarch/overlay/GameBezels/NDS
+2026-12-01 20:59:51 Git default bezel file : Nintendo-DS.png
+2026-12-01 20:59:51 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 20:59:51 Installing system for nds
+2026-12-01 20:59:51 File zip : https://github.com/thebezelproject/bezelproject-NDS/archive/master.zip
+2026-12-01 20:59:51 Downloading file. Please wait...
+2026-12-01 21:01:52 Unzipping file...
+2026-12-01 21:02:11 Generating md5 and index files...
+2026-12-01 21:02:11 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:02:58 7492 bezels for system nds were generated
+2026-12-01 21:03:03 Current system #35 neogeo
+2026-12-01 21:03:03 URL : https://github.com/thebezelproject/bezelproject-MAME
+2026-12-01 21:03:03 Git repository : bezelproject-MAME
+2026-12-01 21:03:03 Git bezels path : /retroarch/overlay/ArcadeBezels
+2026-12-01 21:03:03 Git default bezel file : MAME-Horizontal.png
+2026-12-01 21:03:03 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:03:03 Installing system for neogeo
+2026-12-01 21:03:03 File zip : https://github.com/thebezelproject/bezelproject-MAME/archive/master.zip
+2026-12-01 21:03:03 Downloading file. Please wait...
+2026-12-01 21:04:27 Unzipping file...
+2026-12-01 21:04:47 Generating md5 and index files...
+2026-12-01 21:04:47 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:05:53 11205 bezels for system neogeo were generated
+2026-12-01 21:06:06 Current system #36 neogeocd
+2026-12-01 21:06:06 URL : https://github.com/thebezelproject/bezelproject-NG-CD
+2026-12-01 21:06:06 Git repository : bezelproject-NG-CD
+2026-12-01 21:06:06 Git bezels path : /retroarch/overlay/GameBezels/NG-CD
+2026-12-01 21:06:06 Git default bezel file : SNK-Neo-Geo-CD.png
+2026-12-01 21:06:06 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:06:06 Installing system for neogeocd
+2026-12-01 21:06:06 File zip : https://github.com/thebezelproject/bezelproject-NG-CD/archive/master.zip
+2026-12-01 21:06:06 Downloading file. Please wait...
+2026-12-01 21:06:07 Unzipping file...
+2026-12-01 21:06:07 Generating md5 and index files...
+2026-12-01 21:06:07 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:06:08 111 bezels for system neogeocd were generated
+2026-12-01 21:06:08 Current system #37 nes
+2026-12-01 21:06:08 URL : https://github.com/thebezelproject/bezelproject-NES
+2026-12-01 21:06:08 Git repository : bezelproject-NES
+2026-12-01 21:06:08 Git bezels path : /retroarch/overlay/GameBezels/NES
+2026-12-01 21:06:08 Git default bezel file : Nintendo-Entertainment-System.png
+2026-12-01 21:06:08 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:06:08 Installing system for nes
+2026-12-01 21:06:08 File zip : https://github.com/thebezelproject/bezelproject-NES/archive/master.zip
+2026-12-01 21:06:08 Downloading file. Please wait...
+2026-12-01 21:06:55 Unzipping file...
+2026-12-01 21:07:03 Generating md5 and index files...
+2026-12-01 21:07:03 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:07:36 5600 bezels for system nes were generated
+2026-12-01 21:07:43 Current system #38 ngp
+2026-12-01 21:07:43 URL : https://github.com/thebezelproject/bezelproject-NGP
+2026-12-01 21:07:43 Git repository : bezelproject-NGP
+2026-12-01 21:07:43 Git bezels path : /retroarch/overlay/GameBezels/NGP
+2026-12-01 21:07:43 Git default bezel file : SNK-Neo-Geo-Pocket.png
+2026-12-01 21:07:43 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:07:43 Installing system for ngp
+2026-12-01 21:07:43 File zip : https://github.com/thebezelproject/bezelproject-NGP/archive/master.zip
+2026-12-01 21:07:43 Downloading file. Please wait...
+2026-12-01 21:07:43 Unzipping file...
+2026-12-01 21:07:43 Generating md5 and index files...
+2026-12-01 21:07:43 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:07:43 9 bezels for system ngp were generated
+2026-12-01 21:07:43 Current system #39 ngpc
+2026-12-01 21:07:43 URL : https://github.com/thebezelproject/bezelproject-NGPC
+2026-12-01 21:07:43 Git repository : bezelproject-NGPC
+2026-12-01 21:07:43 Git bezels path : /retroarch/overlay/GameBezels/NGP
+2026-12-01 21:07:43 Git default bezel file : SNK-Neo-Geo-Pocket-Color.png
+2026-12-01 21:07:43 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:07:43 Installing system for ngpc
+2026-12-01 21:07:43 File zip : https://github.com/thebezelproject/bezelproject-NGPC/archive/master.zip
+2026-12-01 21:07:43 Downloading file. Please wait...
+2026-12-01 21:07:44 Unzipping file...
+2026-12-01 21:07:44 Generating md5 and index files...
+2026-12-01 21:07:44 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:07:45 43 bezels for system ngpc were generated
+2026-12-01 21:07:45 Current system #40 o2em
+2026-12-01 21:07:45 URL : https://github.com/thebezelproject/bezelproject-Videopac
+2026-12-01 21:07:45 Git repository : bezelproject-Videopac
+2026-12-01 21:07:45 Git bezels path : /retroarch/overlay/GameBezels/Videopac
+2026-12-01 21:07:45 Git default bezel file : Magnavox-Odyssey-2.png
+2026-12-01 21:07:45 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:07:45 Installing system for o2em
+2026-12-01 21:07:45 File zip : https://github.com/thebezelproject/bezelproject-Videopac/archive/master.zip
+2026-12-01 21:07:45 Downloading file. Please wait...
+2026-12-01 21:07:46 Unzipping file...
+2026-12-01 21:07:47 Generating md5 and index files...
+2026-12-01 21:07:47 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:07:47 131 bezels for system o2em were generated
+2026-12-01 21:07:47 Current system #41 pcengine
+2026-12-01 21:07:47 URL : https://github.com/thebezelproject/bezelproject-PCEngine
+2026-12-01 21:07:47 Git repository : bezelproject-PCEngine
+2026-12-01 21:07:47 Git bezels path : /retroarch/overlay/GameBezels/PCEngine
+2026-12-01 21:07:47 Git default bezel file : NEC-PC-Engine.png
+2026-12-01 21:07:47 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:07:47 Installing system for pcengine
+2026-12-01 21:07:47 File zip : https://github.com/thebezelproject/bezelproject-PCEngine/archive/master.zip
+2026-12-01 21:07:47 Downloading file. Please wait...
+2026-12-01 21:07:53 Unzipping file...
+2026-12-01 21:07:54 Generating md5 and index files...
+2026-12-01 21:07:54 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:07:57 496 bezels for system pcengine were generated
+2026-12-01 21:07:57 Current system #42 pcenginecd
+2026-12-01 21:07:57 URL : https://github.com/thebezelproject/bezelproject-PCE-CD
+2026-12-01 21:07:57 Git repository : bezelproject-PCE-CD
+2026-12-01 21:07:57 Git bezels path : /retroarch/overlay/GameBezels/PCE-CD
+2026-12-01 21:07:57 Git default bezel file : NEC-PC-Engine-CD.png
+2026-12-01 21:07:57 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:07:57 Installing system for pcenginecd
+2026-12-01 21:07:57 File zip : https://github.com/thebezelproject/bezelproject-PCE-CD/archive/master.zip
+2026-12-01 21:07:57 Downloading file. Please wait...
+2026-12-01 21:08:01 Unzipping file...
+2026-12-01 21:08:02 Generating md5 and index files...
+2026-12-01 21:08:02 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:08:05 487 bezels for system pcenginecd were generated
+2026-12-01 21:08:05 Current system #43 pcfx
+2026-12-01 21:08:05 URL : https://github.com/thebezelproject/bezelproject-PCFX
+2026-12-01 21:08:05 Git repository : bezelproject-PCFX
+2026-12-01 21:08:05 Git bezels path : /retroarch/overlay/GameBezels/PCFX
+2026-12-01 21:08:05 Git default bezel file : NEC-PC-FX.png
+2026-12-01 21:08:05 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:08:05 Installing system for pcfx
+2026-12-01 21:08:05 File zip : https://github.com/thebezelproject/bezelproject-PCFX/archive/master.zip
+2026-12-01 21:08:05 Downloading file. Please wait...
+2026-12-01 21:08:07 Unzipping file...
+2026-12-01 21:08:07 Generating md5 and index files...
+2026-12-01 21:08:07 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:08:07 66 bezels for system pcfx were generated
+2026-12-01 21:08:07 Current system #44 pico8
+2026-12-01 21:08:07 URL : https://github.com/thebezelproject/bezelproject-Pico
+2026-12-01 21:08:07 Git repository : bezelproject-Pico
+2026-12-01 21:08:07 Git bezels path : /retroarch/overlay/GameBezels/Pico
+2026-12-01 21:08:07 Git default bezel file : Sega-Pico.png
+2026-12-01 21:08:07 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:08:07 Installing system for pico8
+2026-12-01 21:08:07 File zip : https://github.com/thebezelproject/bezelproject-Pico/archive/master.zip
+2026-12-01 21:08:07 Downloading file. Please wait...
+2026-12-01 21:08:11 Unzipping file...
+2026-12-01 21:08:12 Generating md5 and index files...
+2026-12-01 21:08:12 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:08:14 447 bezels for system pico8 were generated
+2026-12-01 21:08:14 Current system #45 psx
+2026-12-01 21:08:15 URL : https://github.com/thebezelproject/bezelproject-PSX
+2026-12-01 21:08:15 Git repository : bezelproject-PSX
+2026-12-01 21:08:15 Git bezels path : /retroarch/overlay/GameBezels/PSX
+2026-12-01 21:08:15 Git default bezel file : Sony-PlayStation.png
+2026-12-01 21:08:15 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:08:15 Installing system for psx
+2026-12-01 21:08:15 File zip : https://github.com/thebezelproject/bezelproject-PSX/archive/master.zip
+2026-12-01 21:08:15 Downloading file. Please wait...
+2026-12-01 21:09:28 Unzipping file...
+2026-12-01 21:09:41 Generating md5 and index files...
+2026-12-01 21:09:41 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:10:32 8550 bezels for system psx were generated
+2026-12-01 21:10:41 Current system #46 saturn
+2026-12-01 21:10:41 URL : https://github.com/thebezelproject/bezelproject-Saturn
+2026-12-01 21:10:41 Git repository : bezelproject-Saturn
+2026-12-01 21:10:41 Git bezels path : /retroarch/overlay/GameBezels/Saturn
+2026-12-01 21:10:41 Git default bezel file : Sega-Saturn.png
+2026-12-01 21:10:41 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:10:41 Installing system for saturn
+2026-12-01 21:10:41 File zip : https://github.com/thebezelproject/bezelproject-Saturn/archive/master.zip
+2026-12-01 21:10:41 Downloading file. Please wait...
+2026-12-01 21:10:59 Unzipping file...
+2026-12-01 21:11:02 Generating md5 and index files...
+2026-12-01 21:11:02 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:11:14 1997 bezels for system saturn were generated
+2026-12-01 21:11:14 Current system #47 scummvm
+2026-12-01 21:11:14 URL : https://github.com/thebezelproject/bezelproject-ScummVM
+2026-12-01 21:11:14 Git repository : bezelproject-ScummVM
+2026-12-01 21:11:14 Git bezels path : /retroarch/overlay/GameBezels/ScummVM
+2026-12-01 21:11:14 Git default bezel file : ScummVM.png
+2026-12-01 21:11:14 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:11:14 Installing system for scummvm
+2026-12-01 21:11:14 File zip : https://github.com/thebezelproject/bezelproject-ScummVM/archive/master.zip
+2026-12-01 21:11:14 Downloading file. Please wait...
+2026-12-01 21:11:18 Unzipping file...
+2026-12-01 21:11:18 Generating md5 and index files...
+2026-12-01 21:11:18 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:11:20 285 bezels for system scummvm were generated
+2026-12-01 21:11:20 Current system #48 sega32x
+2026-12-01 21:11:20 URL : https://github.com/thebezelproject/bezelproject-Sega32X
+2026-12-01 21:11:20 Git repository : bezelproject-Sega32X
+2026-12-01 21:11:20 Git bezels path : /retroarch/overlay/GameBezels/Sega32X
+2026-12-01 21:11:20 Git default bezel file : Sega-32X.png
+2026-12-01 21:11:20 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:11:20 Installing system for sega32x
+2026-12-01 21:11:20 File zip : https://github.com/thebezelproject/bezelproject-Sega32X/archive/master.zip
+2026-12-01 21:11:20 Downloading file. Please wait...
+2026-12-01 21:11:22 Unzipping file...
+2026-12-01 21:11:23 Generating md5 and index files...
+2026-12-01 21:11:23 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:11:24 215 bezels for system sega32x were generated
+2026-12-01 21:11:24 Current system #49 segacd
+2026-12-01 21:11:24 URL : https://github.com/thebezelproject/bezelproject-SegaCD
+2026-12-01 21:11:24 Git repository : bezelproject-SegaCD
+2026-12-01 21:11:24 Git bezels path : /retroarch/overlay/GameBezels/SegaCD
+2026-12-01 21:11:24 Git default bezel file : Sega-CD.png
+2026-12-01 21:11:24 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:11:24 Installing system for segacd
+2026-12-01 21:11:24 File zip : https://github.com/thebezelproject/bezelproject-SegaCD/archive/master.zip
+2026-12-01 21:11:24 Downloading file. Please wait...
+2026-12-01 21:11:29 Unzipping file...
+2026-12-01 21:11:30 Generating md5 and index files...
+2026-12-01 21:11:30 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:11:33 468 bezels for system segacd were generated
+2026-12-01 21:11:33 Current system #50 sg1000
+2026-12-01 21:11:33 URL : https://github.com/thebezelproject/bezelproject-SG-1000
+2026-12-01 21:11:33 Git repository : bezelproject-SG-1000
+2026-12-01 21:11:33 Git bezels path : /retroarch/overlay/GameBezels/SG-1000
+2026-12-01 21:11:33 Git default bezel file : Sega-SG-1000.png
+2026-12-01 21:11:33 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:11:33 Installing system for sg1000
+2026-12-01 21:11:33 File zip : https://github.com/thebezelproject/bezelproject-SG-1000/archive/master.zip
+2026-12-01 21:11:33 Downloading file. Please wait...
+2026-12-01 21:11:34 Unzipping file...
+2026-12-01 21:11:34 Generating md5 and index files...
+2026-12-01 21:11:34 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:11:36 212 bezels for system sg1000 were generated
+2026-12-01 21:11:36 Current system #51 snes
+2026-12-01 21:11:36 URL : https://github.com/thebezelproject/bezelproject-SNES
+2026-12-01 21:11:36 Git repository : bezelproject-SNES
+2026-12-01 21:11:36 Git bezels path : /retroarch/overlay/GameBezels/SNES
+2026-12-01 21:11:36 Git default bezel file : Super-Nintendo-Entertainment-System.png
+2026-12-01 21:11:36 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:11:36 Installing system for snes
+2026-12-01 21:11:36 File zip : https://github.com/thebezelproject/bezelproject-SNES/archive/master.zip
+2026-12-01 21:11:36 Downloading file. Please wait...
+2026-12-01 21:11:48 Unzipping file...
+2026-12-01 21:11:51 Generating md5 and index files...
+2026-12-01 21:11:51 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:00 1445 bezels for system snes were generated
+2026-12-01 21:12:02 Current system #52 sufami
+2026-12-01 21:12:02 URL : https://github.com/thebezelproject/bezelproject-SufamiTurbo
+2026-12-01 21:12:02 Git repository : bezelproject-SufamiTurbo
+2026-12-01 21:12:02 Git bezels path : /retroarch/overlay/GameBezels/SufamiTurbo
+2026-12-01 21:12:02 Git default bezel file : Bandai-Sufami-Turbo.png
+2026-12-01 21:12:02 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:12:02 Installing system for sufami
+2026-12-01 21:12:02 File zip : https://github.com/thebezelproject/bezelproject-SufamiTurbo/archive/master.zip
+2026-12-01 21:12:02 Downloading file. Please wait...
+2026-12-01 21:12:03 Unzipping file...
+2026-12-01 21:12:03 Generating md5 and index files...
+2026-12-01 21:12:03 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:03 15 bezels for system sufami were generated
+2026-12-01 21:12:03 Current system #53 supergrafx
+2026-12-01 21:12:03 URL : https://github.com/thebezelproject/bezelproject-SuperGrafx
+2026-12-01 21:12:03 Git repository : bezelproject-SuperGrafx
+2026-12-01 21:12:03 Git bezels path : /retroarch/overlay/GameBezels/SuperGrafx
+2026-12-01 21:12:03 Git default bezel file : NEC-SuperGrafx.png
+2026-12-01 21:12:03 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:12:03 Installing system for supergrafx
+2026-12-01 21:12:03 File zip : https://github.com/thebezelproject/bezelproject-SuperGrafx/archive/master.zip
+2026-12-01 21:12:03 Downloading file. Please wait...
+2026-12-01 21:12:04 Unzipping file...
+2026-12-01 21:12:04 Generating md5 and index files...
+2026-12-01 21:12:04 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:04 6 bezels for system supergrafx were generated
+2026-12-01 21:12:04 Current system #54 supervision
+2026-12-01 21:12:04 URL : https://github.com/thebezelproject/bezelproject-Supervision
+2026-12-01 21:12:04 Git repository : bezelproject-Supervision
+2026-12-01 21:12:04 Git bezels path : /retroarch/overlay/GameBezels/Supervision
+2026-12-01 21:12:04 Git default bezel file : Watara-Supervision.png
+2026-12-01 21:12:04 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:12:04 Installing system for supervision
+2026-12-01 21:12:04 File zip : https://github.com/thebezelproject/bezelproject-Supervision/archive/master.zip
+2026-12-01 21:12:04 Downloading file. Please wait...
+2026-12-01 21:12:05 Unzipping file...
+2026-12-01 21:12:06 Generating md5 and index files...
+2026-12-01 21:12:06 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:06 73 bezels for system supervision were generated
+2026-12-01 21:12:06 Current system #55 vectrex
+2026-12-01 21:12:06 URL : https://github.com/thebezelproject/bezelproject-GCEVectrex
+2026-12-01 21:12:06 Git repository : bezelproject-GCEVectrex
+2026-12-01 21:12:06 Git bezels path : /retroarch/overlay/GameBezels/GCEVectrex
+2026-12-01 21:12:06 Git default bezel file : GCE-Vectrex.png
+2026-12-01 21:12:06 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:12:06 Installing system for vectrex
+2026-12-01 21:12:06 File zip : https://github.com/thebezelproject/bezelproject-GCEVectrex/archive/master.zip
+2026-12-01 21:12:06 Downloading file. Please wait...
+2026-12-01 21:12:07 Unzipping file...
+2026-12-01 21:12:07 Generating md5 and index files...
+2026-12-01 21:12:07 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:08 130 bezels for system vectrex were generated
+2026-12-01 21:12:08 Current system #56 virtualboy
+2026-12-01 21:12:08 URL : https://github.com/thebezelproject/bezelproject-Virtualboy
+2026-12-01 21:12:08 Git repository : bezelproject-Virtualboy
+2026-12-01 21:12:08 Git bezels path : /retroarch/overlay/GameBezels/Virtualboy
+2026-12-01 21:12:08 Git default bezel file : Nintendo-Virtual-Boy.png
+2026-12-01 21:12:08 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:12:08 Installing system for virtualboy
+2026-12-01 21:12:08 File zip : https://github.com/thebezelproject/bezelproject-Virtualboy/archive/master.zip
+2026-12-01 21:12:08 Downloading file. Please wait...
+2026-12-01 21:12:09 Unzipping file...
+2026-12-01 21:12:09 Generating md5 and index files...
+2026-12-01 21:12:09 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:10 78 bezels for system virtualboy were generated
+2026-12-01 21:12:10 Current system #57 wswan
+2026-12-01 21:12:10 URL : https://github.com/thebezelproject/bezelproject-WonderSwan
+2026-12-01 21:12:10 Git repository : bezelproject-WonderSwan
+2026-12-01 21:12:10 Git bezels path : /retroarch/overlay/GameBezels/WonderSwan
+2026-12-01 21:12:10 Git default bezel file : Bandai-WonderSwan-Horizontal.png
+2026-12-01 21:12:10 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:12:10 Installing system for wswan
+2026-12-01 21:12:10 File zip : https://github.com/thebezelproject/bezelproject-WonderSwan/archive/master.zip
+2026-12-01 21:12:10 Downloading file. Please wait...
+2026-12-01 21:12:12 Unzipping file...
+2026-12-01 21:12:12 Generating md5 and index files...
+2026-12-01 21:12:12 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:13 209 bezels for system wswan were generated
+2026-12-01 21:12:13 Current system #58 wswanc
+2026-12-01 21:12:13 URL : https://github.com/thebezelproject/bezelproject-WonderSwanColor
+2026-12-01 21:12:13 Git repository : bezelproject-WonderSwanColor
+2026-12-01 21:12:13 Git bezels path : /retroarch/overlay/GameBezels/WonderSwanColor
+2026-12-01 21:12:13 Git default bezel file : Bandai-WonderSwan—Color-Horizontal.png
+2026-12-01 21:12:13 Download dir : /tmp/tmp.6Cx4TL8xev
+2026-12-01 21:12:13 Installing system for wswanc
+2026-12-01 21:12:13 File zip : https://github.com/thebezelproject/bezelproject-WonderSwanColor/archive/master.zip
+2026-12-01 21:12:13 Downloading file. Please wait...
+2026-12-01 21:12:15 Unzipping file...
+2026-12-01 21:12:15 Generating md5 and index files...
+2026-12-01 21:12:15 Directory /home/runner/work/bezel-index/bezel-index/scripts/thebezelproject already exist
+2026-12-01 21:12:17 227 bezels for system wswanc were generated
+2026-12-01 21:12:17 * Cleanup and exiting
